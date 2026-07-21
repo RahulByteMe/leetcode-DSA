@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0078-subsets) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
