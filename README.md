@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0216-combination-sum-iii) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
