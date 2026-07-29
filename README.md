@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0139-word-break) |
 | [0216-combination-sum-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0216-combination-sum-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0231-power-of-two) |
 | [0461-hamming-distance](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0461-hamming-distance) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
