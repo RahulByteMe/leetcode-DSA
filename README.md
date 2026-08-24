@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 ## Math
 |  |
 | ------- |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0282-expression-add-operators) |
 | [0509-fibonacci-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0509-fibonacci-number) |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 ## Recursion
 |  |
 | ------- |
@@ -198,5 +202,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1927-sum-game) |
+## Minimax
+|  |
+| ------- |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 <!---LeetCode Topics End-->
