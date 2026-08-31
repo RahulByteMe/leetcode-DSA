@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
 ## Hash Table
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1386-cinema-seat-allocation](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
@@ -296,10 +298,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
 ## Stack
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
 ## Quickselect
 |  |
 | ------- |
@@ -320,4 +324,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0912-sort-an-array) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
