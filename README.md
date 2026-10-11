@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3731-find-missing-elements) |
 ## String
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Math
@@ -218,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0461-hamming-distance) |
 | [1386-cinema-seat-allocation](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
