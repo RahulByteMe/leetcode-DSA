@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1472-design-browser-history](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1472-design-browser-history) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1672-richest-customer-wealth](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1672-richest-customer-wealth) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0037-sudoku-solver) |
 | [0130-surrounded-regions](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0130-surrounded-regions) |
+| [1672-richest-customer-wealth](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1672-richest-customer-wealth) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Greedy
 |  |
