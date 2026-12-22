@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1004-max-consecutive-ones-iii](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1386-cinema-seat-allocation](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0785-is-graph-bipartite](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Union-Find
 |  |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0037-sudoku-solver) |
 | [0130-surrounded-regions](https://github.com/RahulByteMe/leetcode-DSA/tree/master/0130-surrounded-regions) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1672-richest-customer-wealth](https://github.com/RahulByteMe/leetcode-DSA/tree/master/1672-richest-customer-wealth) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RahulByteMe/leetcode-DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Greedy
